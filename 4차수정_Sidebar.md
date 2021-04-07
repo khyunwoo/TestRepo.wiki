@@ -5,7 +5,8 @@
   * [물건 구매](비품-구매)
   * [영수증 처리](총무-영수증-처리)
   * [커밋 컨벤션](SOMMA-커밋-컨벤션)
-
+  * [블로그 작성 및 테스트](블로그-작성) 
+    * [블로그 보안 업데이트](블로그-보안-업데이트)
 
 ## 회사 조직 구성 
    <details>
@@ -136,27 +137,13 @@
 
   </details>
 
-## 블로그 작성 및 관리
-  
-  * [블로그 작성 및 테스트](블로그-작성) 
-  * [블로그 보안 업데이트](블로그-보안-업데이트)
-
-## 기타
-  * [네트워크 설정](네트워크-설정)
-  * [Virtual Box](Virtual-Box)
-  * [윈도우 환경 자동 로그인](윈도우-환경-자동-로그인)
-  * [사용법](Git-사용법)
-
----
-
 
 ## 제품 비교
-
-* ### EDR solutions
 <details>
-<summary>자세히 보기</summary>
+<summary>EDR solutions</summary>
 
 * [EDR reference-1](BENCHMARK-edr-ref)
 * [EDR reference-2](BENCHMARK-edr-ref_b)
 * [Genian Insight E 리뷰](BENCHMARK-genian-insights-e)
 </details>
+
