@@ -47,16 +47,21 @@
   <details>
   <summary>Monster </summary>
  
-  * [MONSTER 개발 명세서](ANY-MONSTER-개발-명세서)
-  * [MDP 기업 계정 관리](MDP-Auth-기업-계정-관리)
+  * #### 에이전트
+  * #### 플랫폼
+    * [MONSTER 개발 명세서](ANY-MONSTER-개발-명세서)
+    * [MDP 기업 계정 관리](MDP-Auth-기업-계정-관리)
 
   </details>
 
   <details>
   <summary> ANY Office </summary>
- 
-  * [MDP, ANY Auth 기업 계정 관리](MDP-Auth-기업-계정-관리)
-  * [ANY 설계 내용 정리](ANY-MONSTER-개발-명세서)
+
+  * #### 에이전트
+  * #### 플랫폼
+    * [MDP, ANY Auth 기업 계정 관리](MDP-Auth-기업-계정-관리)
+    * [ANY 설계 내용 정리](ANY-MONSTER-개발-명세서)
+
 
   </details>
 
@@ -70,7 +75,7 @@
   </details>
 
 
-## 기술 문서
+## 통합 기술 문서
   <details>
   <summary>개발 환경 구성</summary>
 
