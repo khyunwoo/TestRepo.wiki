@@ -30,7 +30,7 @@
 
 
   <details>
-  <summary> 플랫폼 개발 파트 </summary>
+  <summary>플랫폼 개발 파트</summary>
 
   * [MDP 브랜치 전략](MDP-브랜치-전략)
   * [python 코딩 규칙](python코딩-규칙)
@@ -45,7 +45,7 @@
 
 ## 서비스
   <details>
-  <summary>Monster </summary>
+  <summary>Monster</summary>
 
   * #### [소개]()
   * #### [구성도]()
@@ -69,7 +69,7 @@
   </details>
 
   <details>
-  <summary> ANY Office </summary>
+  <summary>ANY Office</summary>
 
   * #### [소개]()
   * #### [구성도]()
@@ -86,11 +86,11 @@
     <summary>자세히보기</summary>
 
     * #### 테스트 환경(로컬)
-      * ANY Office
-      * ANY PMS
-      * ANY LMS
-      * ANY SMS
-      * ANY AMS
+      * [ANY Office]()
+      * [ANY PMS]()
+      * [ANY LMS]()
+      * [ANY SMS]()
+      * [ANY AMS]()
 
     * #### 배포 방법
 
