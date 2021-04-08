@@ -43,34 +43,88 @@
 
   </details>
 
-## 서비스 소개
+## 서비스
   <details>
   <summary>Monster </summary>
- 
-  * #### 에이전트
-  * #### 플랫폼
-    * [MONSTER 개발 명세서](ANY-MONSTER-개발-명세서)
-    * [MDP 기업 계정 관리](MDP-Auth-기업-계정-관리)
+
+  * #### [소개]()
+  * #### [구성도]()
+  * #### [에이전트]()
+
+    <details>
+    <summary>자세히보기</summary>
+
+    </details>
+
+  * #### [플랫폼]()
+
+    <details>
+    <summary>자세히보기</summary>
+
+      * [MONSTER 개발 명세서](ANY-MONSTER-개발-명세서)
+      * [MDP 기업 계정 관리](MDP-Auth-기업-계정-관리)
+
+    </details>
 
   </details>
 
   <details>
   <summary> ANY Office </summary>
 
-  * #### 에이전트
-  * #### 플랫폼
-    * [MDP, ANY Auth 기업 계정 관리](MDP-Auth-기업-계정-관리)
-    * [ANY 설계 내용 정리](ANY-MONSTER-개발-명세서)
+  * #### [소개]()
+  * #### [구성도]()
+  * #### [에이전트]()
 
+    <details>
+    <summary>자세히보기</summary>
+
+    </details>
+
+  * #### [플랫폼]()
+    
+    <details>
+    <summary>자세히보기</summary>
+
+    * #### 테스트 환경(로컬)
+      * ANY Office
+      * ANY PMS
+      * ANY LMS
+      * ANY SMS
+      * ANY AMS
+
+    * #### 배포 방법
+
+    </details>
 
   </details>
 
   <details>
   <summary>Cheiron</summary>
-  
-  * [ARES](Archive)
-    * [ARES-Trouble-Shooting](ARES-Trouble-Shooting)
-    * [파이썬 배포 파일 생성 방법](파이썬-배포-파일-생성-방법)
+
+  * #### [소개]()
+    * [ARES](Archive)
+      * [ARES-Trouble-Shooting](ARES-Trouble-Shooting)
+      * [파이썬 배포 파일 생성 방법](파이썬-배포-파일-생성-방법)
+  * #### [구성도]()
+  * #### [에이전트]()
+
+    <details>
+    <summary>자세히보기</summary>
+
+    </details>
+
+  * #### [플랫폼]()
+
+    <details>
+    <summary>자세히보기</summary>
+
+      * [MONSTER 개발 명세서](ANY-MONSTER-개발-명세서)
+      * [MDP 기업 계정 관리](MDP-Auth-기업-계정-관리)
+
+    </details>
+
+  </details>
+
 
   </details>
 
